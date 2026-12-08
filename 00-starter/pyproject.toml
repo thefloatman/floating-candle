@@ -1,0 +1,9 @@
+[project]
+name = "floating-candle-starter"
+version = "0.1.0"
+description = "Floating Candle starter: a blank Reflex app for the LITS 2026 live build."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "reflex>=0.11.0",
+]
