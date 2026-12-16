@@ -1,4 +1,4 @@
-# 03-harnessed
+# 02-harnessed
 
 The same app, built with a harness around the agent:
 

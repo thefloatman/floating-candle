@@ -8,8 +8,8 @@ It shows **signals, not investment advice**.
 Each folder is a self-contained app with its own `pyproject.toml` and `README.md`.
 
 - `00-starter/`: blank Reflex app
-- `01-one-shot-small-model/`, `02-one-shot-big-model/`: one-shot output from the live demo, kept exactly as produced
-- `03-harnessed/`: the harnessed version (has its own `AGENTS.md`)
+- `01-one-shot/`: one-shot output from the live demo, kept exactly as produced
+- `02-harnessed/`: the harnessed version (has its own `AGENTS.md`)
 
 All apps use port 3000, so run one at a time.
 
@@ -23,6 +23,6 @@ uv run pytest
 
 ## Rules
 
-- Don't edit the `*-one-shot-*` folders.
+- Don't edit the `01-one-shot/` folder.
 - No secrets, `.env` or API keys in code or Git.
 - Commit only made-up price data, never real Yahoo data.

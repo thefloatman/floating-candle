@@ -10,9 +10,8 @@ It uses [Reflex](https://reflex.dev) (Python web apps) and [yfinance](https://gi
 | Folder | What it is | When |
 |---|---|---|
 | [`00-starter/`](00-starter/) | Blank Reflex app. Start here. | Before class |
-| [`01-one-shot-small-model/`](01-one-shot-small-model/) | What a small model built from one prompt | After class |
-| [`02-one-shot-big-model/`](02-one-shot-big-model/) | What a big model built from the same prompt | After class |
-| [`03-harnessed/`](03-harnessed/) | The same app built with AGENTS.md, MCP, a skill, plan mode and tests | After class |
+| [`01-one-shot/`](01-one-shot/) | What the agent built from one prompt | After class |
+| [`02-harnessed/`](02-harnessed/) | The same app built with AGENTS.md, MCP, a skill, plan mode and tests | After class |
 
 Each folder is a separate app with its own setup. They all use port 3000, so **run one at a time**.
 
