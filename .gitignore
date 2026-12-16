@@ -18,4 +18,5 @@ node_modules/
 
 # Local tooling
 .serena/
+.openidea/
 .DS_Store
